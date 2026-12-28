@@ -1,0 +1,6 @@
+{
+  "name": "SKYCAST AI",
+  "description": "AI-powered meteorological intelligence platform with live Open-Meteo weather forecasts, Gemini conversational weather assistant, interactive RainViewer radar maps, alerts, and historical ML analysis.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
